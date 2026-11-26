@@ -31,3 +31,22 @@ Thumbs.db
 
 # VS Code local settings
 .vscode/
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset cache and downloaded raw images
+datasets/gso_cereal_box/.cache/
+datasets/gso_cereal_box/cereal_box/rgb/
+
+# Large intermediate visualizations
+outputs/features/
+outputs/masked_features/
+outputs/feature_matches/
+outputs/geometric_verification/
+outputs/all_view_features/
+outputs/multiview_matching/
+outputs/mask_previews_all/
